@@ -119,7 +119,7 @@ Automation that can't be checked is a liability. Convert to Frame is designed ar
 2. Unzip it, **close Revit**, and double-click **`install.bat`**.
 3. Open Revit 2027 → **Convert to Frame** tab → **Convert**. The sample drawings are already selected, so click **Run analysis → Build in Revit**.
 
-You need **Revit 2027** and **Python 3** (tick *"Add python.exe to PATH"* when installing Python). Load *M_Concrete-Rectangular Beam* (Insert → Load Autodesk Family) if Revit asks. To remove it, run `uninstall.bat` in the install folder.
+You need **Revit 2027** and **Python 3** (tick *"Add python.exe to PATH"* when installing Python). Load any structural members (Insert → Load Autodesk Family) if Revit asks. To remove it, run `uninstall.bat` in the install folder.
 
 ### Option 2: Run it from the source code (for developers)
 You also need **Visual Studio 2022 or newer** with the **.NET desktop development** workload (.NET 10), and **Git**.
@@ -163,7 +163,7 @@ Feedback is the reason this project is public.
 
 ## License
 
-[MIT](LICENSE): free to use, change and share, as long as the copyright notice is kept.
+[MIT](LICENSE)
 
 ## Limits known
 
@@ -171,6 +171,8 @@ Feedback is the reason this project is public.
 - Walls must be horizontal or vertical. Angled and curved walls are on the roadmap.
 - Rectangular concrete columns and beams only. No footings.
 - Works from DXF. DWG files need converting first.
+- Only buildings upto 10 storeys can be built as of now. 
+- Best for smaller residential buildings. 
 
 ---
 
