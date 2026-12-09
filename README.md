@@ -88,15 +88,38 @@ Automation that can't be checked is a liability. Convert to Frame is designed ar
 
 ## How to use it
 
-**1. Open the Convert to Frame tab in Revit.** Everything is in one place: build the model, review it, and get the report.
+
+**1. Preparing the floor plan**: All drawn at the **same position** (the same origin), so the floors line up.
+
+**Walls** are two parallel lines (or polylines), 60–300 mm apart, drawn horizontal or vertical.
+
+**Layers are recognised by name.** You don't need exact names. Prefixes and suffixes like `A-WALL` or `WALL_EXT` work too.
+
+| Put this on a layer named... | Examples | 
+|---|---|
+| **Walls** | `WALL`,`walls`, `BRICK`, `MASONRY`, `BLOCKWORK`, `PARTITION`, `WAL`… | 
+| **Doors** | `DOOR`, `DR`, `DRS`, `D1`, `D2`, `doors`… | 
+| **Windows** | `WINDOW`, `wdw`, `GLAZING`, `VENT`, `WIN`, `WDW`, `W1`, `W2`… | 
+| **Stairs** | `STAIR`, `STEPS`, `STRS`, `stairs`… | 
+| **Centerline** | `centre`, `center`, `CL`, `cl`… | 
+| **Keep clear** (optional) | `PARKING`, `GARAGE`, `CARPORT`, `NOCOL`, `KEEPCLEAR`… | 
+
+
+**Ignored automatically:** dimensions, centre lines, text, hatching, grids and `DEFPOINTS`.
+
+**Units:** read from the drawing, or pick mm, cm, m, in or ft for each floor in the Convert window.
+
+If something isn't picked up, open **Full log** after Run analysis. The first lines show which layer was read as what.
+
+**2. Open the Convert to Frame tab in Revit.** Everything is in one place: build the model, review it, and get the report.
 
 ![Convert to Frame ribbon](docs/images/ribbon.png)
 
-**2. Click Convert, pick one DXF per floor, and set the sizes.** Click **Run analysis** to see the proposal as plan pictures, then **Build in Revit**.
+**3. Click Convert, pick one DXF per floor, and set the sizes.** Click **Run analysis** to see the proposal as plan pictures, then **Build in Revit**.
 
 ![Convert window](docs/images/window.png)
 
-**3. Review the model.** Approve, reject or ask why, member by member.
+**4. Review the model.** Approve, reject or ask why, member by member.
 
 ---
 

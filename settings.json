@@ -16,9 +16,48 @@
   "plinth_beams": true,
   "ground_slab": true,
   "overrides": {
-    "columns": [],
-    "beams": [],
-    "slabs": []
+    "columns": [
+      {
+        "ids": [
+          "C21"
+        ],
+        "width": 435,
+        "depth": 445
+      }
+    ],
+    "beams": [
+      {
+        "ids": [
+          "B36"
+        ],
+        "levels": [
+          "First Floor"
+        ],
+        "width": 245,
+        "depth": 430
+      },
+      {
+        "ids": [
+          "B30"
+        ],
+        "levels": [
+          "Roof"
+        ],
+        "width": 245,
+        "depth": 430
+      }
+    ],
+    "slabs": [
+      {
+        "ids": [
+          "S13"
+        ],
+        "levels": [
+          "First Floor"
+        ],
+        "thickness": 165
+      }
+    ]
   },
   "floors": [
     {
@@ -31,7 +70,7 @@
     }
   ],
   "same_plan_all_floors": false,
-  "plinth_beam_width": 230,
-  "plinth_beam_depth": 325,
+  "plinth_beam_width": 235,
+  "plinth_beam_depth": 300,
   "ground_slab_thickness": 125
 }
