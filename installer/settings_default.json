@@ -1,0 +1,26 @@
+{
+  "floors": [
+    {"dxf": "data/input/sample_gf.dxf", "units": "cm"},
+    {"dxf": "data/input/sample_ff.dxf", "units": "cm"}
+  ],
+  "same_plan_all_floors": false,
+  "storeys": 2,
+  "floor_height": 3000,
+  "column_width": 450,
+  "column_depth": 450,
+  "beam_width": 230,
+  "beam_depth": 450,
+  "slab_thickness": 150,
+  "plinth_beams": true,
+  "plinth_beam_width": 230,
+  "plinth_beam_depth": 400,
+  "ground_slab": true,
+  "ground_slab_thickness": 125,
+  "max_span": 5000,
+  "warn_span": 4500,
+  "opening_clearance": 50,
+  "grid_min_thickness": 115,
+  "grid_merge_tol": 300,
+  "min_column_gap": 1000,
+  "overrides": {"columns": [], "beams": [], "slabs": []}
+}

@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Visual Studio / C#
+**/bin/
+**/obj/
+.vs/
+*.user
+
+# made by the tool when it runs, or by make_package.bat
+data/output/
+dist/
+
+# Revit backups and Autodesk library families (not ours to share)
+*.0001.rvt
+*.bak
+*.rfa
